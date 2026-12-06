@@ -262,3 +262,15 @@ footer.site .bottom{border-top:1px solid rgba(184,155,127,.3);padding:16px 0 84p
 .hotel-group{margin-bottom:38px}
 .hotel-group h2{font-size:clamp(1.3rem,3vw,1.7rem);font-weight:800;margin-bottom:18px}
 .hotel-group h2::after{content:"";display:block;width:56px;height:4px;background:linear-gradient(90deg,var(--gold),var(--beige));border-radius:2px;margin-top:10px}
+
+.book-photo{position:relative;border-radius:14px;overflow:hidden;margin-bottom:18px}
+.book-photo img{width:100%;height:220px;object-fit:cover;display:block}
+.book-photo span{position:absolute;bottom:12px;inset-inline-start:12px;background:var(--navy);color:#fff;font-weight:800;font-size:.9rem;padding:6px 14px;border-radius:999px;border:1px solid var(--gold)}
+.form-sec{font-size:1.05rem;font-weight:800;color:var(--navy);margin:14px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
+.form-sec:first-of-type{margin-top:2px}
+.trip-summary{background:var(--navy);color:#fff;border-radius:14px;padding:18px;margin-top:18px}
+.trip-summary h3{color:#fff;font-size:1rem;margin:0 0 12px}
+.ts-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}
+.ts-grid span{display:block;font-size:.82rem;color:#c9d2da}
+.ts-grid b{font-size:.95rem;color:#fff}
+@media(max-width:900px){.wa-float{width:52px;height:52px;padding:11px;bottom:70px}main{padding-bottom:40px}}
