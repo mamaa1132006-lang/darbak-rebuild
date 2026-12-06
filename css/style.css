@@ -137,12 +137,12 @@ html[dir="rtl"] .drawer nav a.on{box-shadow:inset -3px 0 0 var(--beige)}
 .hero .stat span{font-size:.85rem;color:#c9d2da}
 
 /* 6) البطاقات والأقسام */
-.grid-routes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.grid-routes{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
 .grid-why{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
 .grid-fleet{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:18px}
 .grid-svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
-.route{padding:20px;display:flex;flex-direction:column;gap:12px;background:var(--navy);color:#fff;border-color:var(--navy)}
+.route{padding:20px;display:flex;flex-direction:column;gap:12px;background:var(--navy);color:#fff;border-color:var(--navy);aspect-ratio:1/1;justify-content:space-between}
 .route h3{color:#fff}
 .route p{color:#c9d2da}
 .route .icon-box{background:rgba(201,162,39,.18);color:#e8c96a}
@@ -275,9 +275,10 @@ footer.site .bottom{border-top:1px solid rgba(184,155,127,.3);padding:16px 0 84p
   .hotel-meta{font-size:.78rem}
   .hotel-actions{flex-direction:column;gap:8px}
   .hotel-actions .btn{padding:9px 6px;font-size:.85rem}
-  .route{padding:14px 12px;gap:8px}
-  .route h3{font-size:.95rem}
-  .route p{font-size:.82rem}
+  .route{padding:10px;gap:8px}
+  .route .icon-box{width:40px;height:40px}
+  .route h3{font-size:.9rem}
+  .route p{font-size:.78rem}
   .why{padding:16px 10px}
   .why h3{font-size:.92rem}
   .why p{font-size:.82rem}
