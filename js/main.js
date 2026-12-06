@@ -278,6 +278,7 @@ var I18N = {
   "سوفيتيل شهد المدينة":"Sofitel Shahd Al Madinah",
   "دار التقوى":"Dar Al Taqwa",
   "حجز واتساب":"WhatsApp Booking",
+  "احجز النقل":"Book transfer",
   "إقامة فاخرة بجوار الحرم":"Luxury stay next to the Haram",
   "احجز هذا الفندق":"Book This Hotel",
 };
