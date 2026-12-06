@@ -58,7 +58,7 @@ if (document.getElementById("routesGrid")) document.getElementById("routesGrid")
     '<div class="r-top"><span class="icon-box">' + ic + '</span><h3>' + r + '</h3></div>' +
     '<p>سيارة VIP حديثة 2025 مع سائق محترف — السعر متفق عليه مسبقًا.</p>' +
     '<div class="r-actions">' +
-      '<a class="r-book" href="book.html?route=' + encodeURIComponent(r) + '">احجز الآن</a>' +
+      '<a class="r-book" href="booking.html?route=' + encodeURIComponent(r) + '">احجز الآن</a>' +
       '<a class="r-wa" target="_blank" rel="noopener" href="' + waLink("مرحبًا، أرغب بحجز رحلة: " + r) + '">واتساب</a>' +
     '</div></article>';
 }).join("");
@@ -68,12 +68,12 @@ if (document.getElementById("fleetGrid")) document.getElementById("fleetGrid").i
     '<div class="photo"><img src="' + c.img + '" alt="' + c.ar + ' 2025 — ' + c.desc + '" loading="lazy" /></div>' +
     '<div class="c-body"><span class="c-tag">' + c.tag + '</span>' +
     '<h3>' + c.name + '</h3><p>' + c.desc + ' · مع سائق محترف</p>' +
-    '<a class="book-link" href="book.html?car=' + encodeURIComponent(c.name) + '">احجز هذه السيارة ←</a>' +
+    '<a class="book-link" href="booking.html?car=' + encodeURIComponent(c.name) + '">احجز هذه السيارة ←</a>' +
     '</div></article>';
 }).join("");
 
 /* ── 4) الموجّه: الصفحة الرئيسية فقط (#/home) ──
-   الحجز صفحة مستقلة حقيقية منفصلة (book.html) تُفتح برابط مباشر من كل أزرار الحجز،
+   الحجز صفحة مستقلة حقيقية منفصلة (booking.html) تُفتح برابط مباشر من كل أزرار الحجز،
    ورابط الفنادق #/hotels محفوظ لصفحتها المنفصلة القادمة */
 var PAGES = {
   home:   {el:"page-home",   title:"دربك للنقل | نقل فاخر جدة مكة المدينة 2025 | سيارات VIP مع سائق",
@@ -120,14 +120,14 @@ function renderPage(){
 window.addEventListener("hashchange", renderPage);
 
 /* روابط أقسام الرئيسية: تمرير داخل الصفحة إن وُجد القسم،
-   وإلا الانتقال إلى index.html#القسم */
+   وإلا الانتقال إلى darbak.site.html#القسم */
 document.querySelectorAll("[data-scroll]").forEach(function(a){
   a.addEventListener("click", function(e){
     e.preventDefault();
     var id = a.getAttribute("data-scroll");
     var target = document.getElementById(id);
     if (target) { target.scrollIntoView({behavior:"smooth"}); return; }
-    location.href = "index.html#" + id;
+    location.href = "darbak.site.html#" + id;
   });
 });
 
@@ -222,7 +222,7 @@ if (_lt) _lt.addEventListener("click", function(){
 /* تشغيل الموجّه عند فتح الصفحة */
 renderPage();
 
-/* يعمل هذا القسم فقط في book.html */
+/* يعمل هذا القسم فقط في booking.html */
 (function(){
   if (!document.getElementById("bookForm")) return;
 /* ── 9) صفحة الحجز: قائمة السيارات · تعبئة الاختيار القادم من الرئيسية (route/car) · إرسال الحجز عبر واتساب ── */
