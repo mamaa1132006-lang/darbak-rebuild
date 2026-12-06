@@ -264,8 +264,7 @@ footer.site .bottom{border-top:1px solid rgba(184,155,127,.3);padding:16px 0 84p
 .hotel-group h2::after{content:"";display:block;width:56px;height:4px;background:linear-gradient(90deg,var(--gold),var(--beige));border-radius:2px;margin-top:10px}
 
 .book-photo{position:relative;border-radius:14px;overflow:hidden;margin-bottom:18px}
-.book-photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;object-position:center;display:block;background:#e9edf0}
-.book-photo span{position:absolute;bottom:12px;inset-inline-start:12px;background:var(--navy);color:#fff;font-weight:800;font-size:.9rem;padding:6px 14px;border-radius:999px;border:1px solid var(--gold)}
+.book-photo img{width:100%;height:auto;aspect-ratio:1600/1142;object-fit:cover;object-position:center;display:block;background:#e9edf0}
 .form-sec{font-size:1.05rem;font-weight:800;color:var(--navy);margin:14px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
 .form-sec:first-of-type{margin-top:2px}
 .trip-summary{background:var(--navy);color:#fff;border-radius:14px;padding:18px;margin-top:18px}
