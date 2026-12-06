@@ -265,6 +265,26 @@ footer.site .bottom{border-top:1px solid rgba(184,155,127,.3);padding:16px 0 84p
 .hotel-actions{display:flex;gap:10px;margin-top:auto}
 .hotel-actions .btn{flex:1;padding:11px 10px}
 .hotel-group{margin-bottom:38px}
+@media(max-width:640px){
+  .hotels-grid,.grid-fleet,.grid-routes,.grid-why,.grid-svc,.steps{grid-template-columns:repeat(2,1fr);gap:10px}
+  .hotel-photo img{height:120px}
+  .hotel-body{padding:10px 10px 12px;gap:6px}
+  .hotel-body h3{font-size:.95rem}
+  .hotel-body p{font-size:.82rem}
+  .hotel-body .city-tag{font-size:.68rem;padding:2px 8px}
+  .hotel-meta{font-size:.78rem}
+  .hotel-actions{flex-direction:column;gap:8px}
+  .hotel-actions .btn{padding:9px 6px;font-size:.85rem}
+  .route{padding:14px 12px;gap:8px}
+  .route h3{font-size:.95rem}
+  .route p{font-size:.82rem}
+  .why{padding:16px 10px}
+  .why h3{font-size:.92rem}
+  .why p{font-size:.82rem}
+  .svc{padding:18px 10px}
+  .svc h3{font-size:.95rem}
+  .svc p{font-size:.82rem}
+}
 .hotel-group h2{font-size:clamp(1.3rem,3vw,1.7rem);font-weight:800;margin-bottom:18px}
 .hotel-group h2::after{content:"";display:block;width:56px;height:4px;background:linear-gradient(90deg,var(--gold),var(--beige));border-radius:2px;margin-top:10px}
 
