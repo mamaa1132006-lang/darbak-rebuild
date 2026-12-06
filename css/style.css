@@ -141,7 +141,12 @@ html[dir="rtl"] .drawer nav a.on{box-shadow:inset -3px 0 0 var(--beige)}
 .grid-fleet{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:18px}
 .grid-svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
-.route{padding:20px;display:flex;flex-direction:column;gap:12px}
+.route{padding:20px;display:flex;flex-direction:column;gap:12px;background:var(--navy);color:#fff;border-color:var(--navy)}
+.route h3{color:#fff}
+.route p{color:#c9d2da}
+.route .icon-box{background:rgba(201,162,39,.18);color:#e8c96a}
+.route .r-book{background:var(--gold);color:#1c2733}
+.route .r-book:hover{background:var(--gold-2);color:#fff}
 .route .r-top{display:flex;align-items:center;gap:12px}
 .icon-box{width:46px;height:46px;flex:none;border-radius:50%;background:var(--beige-soft);display:grid;place-items:center;color:var(--beige-d)}
 .route h3{font-size:1.05rem;font-weight:800}
