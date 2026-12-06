@@ -243,6 +243,8 @@ var I18N = {
   "الاسم الكامل":"Full name","رقم الجوال":"Mobile number","من مدينة":"From city","إلى مدينة":"To city",
   "تاريخ الرحلة":"Trip date","وقت الرحلة":"Trip time","عدد المسافرين":"Passengers",
   "نوع السيارة":"Car type","نوع الرحلة":"Trip type",
+  "بياناتك":"Your details","تفاصيل الرحلة":"Trip details",
+  "ملخص رحلتك":"Your trip summary","سيارات VIP موديل 2025":"2025 VIP cars",
   "اختر المدينة":"Choose a city","الرياض":"Riyadh","جدة":"Jeddah","مكة المكرمة":"Makkah",
   "المدينة المنورة":"Madinah","الطائف":"Taif","مطار جدة":"Jeddah Airport",
   "مطار المدينة":"Madinah Airport","مطار الطائف":"Taif Airport","اختر السيارة":"Choose a car",
@@ -336,6 +338,34 @@ if (route) {
   chip.classList.add("show");
 }
 if (car) carSel.value = car;
+
+/* صورة السيارة أعلى النموذج + ملخص الرحلة المباشر — صور الأسطول الموجودة فقط */
+var bookImg = document.getElementById("bookCarImg");
+function carImgFor(name){
+  var found = null;
+  FLEET.forEach(function(c){ if (c.name === name) found = c; });
+  return found ? found.img : "assets/mercedes-s-class.jpg";
+}
+function updateBookPhoto(){
+  if (!bookImg) return;
+  var v = carSel.value;
+  bookImg.src = carImgFor(v);
+  bookImg.alt = (v || "مرسيدس S-Class 2025") + " — سيارة فاخرة للحجز مع دربك";
+}
+var sumIds = {sumFrom:"fFrom", sumTo:"fTo", sumDate:"fDate", sumTime:"fTime", sumCar:"fCar", sumPax:"fPax"};
+function updateSummary(){
+  Object.keys(sumIds).forEach(function(sumId){
+    var el = document.getElementById(sumId);
+    var src = document.getElementById(sumIds[sumId]);
+    if (el && src) el.textContent = src.value ? src.value : "—";
+  });
+}
+["fFrom","fTo","fDate","fTime","fCar","fPax"].forEach(function(id){
+  var el = document.getElementById(id);
+  if (el) el.addEventListener("change", function(){ updateSummary(); updateBookPhoto(); });
+});
+updateSummary();
+updateBookPhoto();
 
 document.getElementById("bookForm").addEventListener("submit", function(e){
   e.preventDefault();
