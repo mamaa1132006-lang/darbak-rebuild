@@ -244,7 +244,7 @@ var I18N = {
   "تاريخ الرحلة":"Trip date","وقت الرحلة":"Trip time","عدد المسافرين":"Passengers",
   "نوع السيارة":"Car type","نوع الرحلة":"Trip type",
   "بياناتك":"Your details","تفاصيل الرحلة":"Trip details",
-  "ملخص رحلتك":"Your trip summary","سيارات VIP موديل 2025":"2025 VIP cars",
+  "ملخص رحلتك":"Your trip summary",
   "اختر المدينة":"Choose a city","الرياض":"Riyadh","جدة":"Jeddah","مكة المكرمة":"Makkah",
   "المدينة المنورة":"Madinah","الطائف":"Taif","مطار جدة":"Jeddah Airport",
   "مطار المدينة":"Madinah Airport","مطار الطائف":"Taif Airport","اختر السيارة":"Choose a car",
