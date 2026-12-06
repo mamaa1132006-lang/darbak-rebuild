@@ -13,7 +13,7 @@
   --beige:#b89b7f; --beige-d:#9c7f61; --beige-soft:rgba(184,155,127,.13);
   --gold:#c9a227; --gold-2:#a9861d; --gold-soft:rgba(201,162,39,.14);
   --brown:#7a5c3e; --brown-d:#5d4630; --dark:#1c2733;
-  --bg:#ffffff; --surface:#fff; --ink:#2c3e50; --ink-2:#5d6d7e; --line:#e2e6ea;
+  --bg:#ffffff; --bg-soft:#f8f5f1; --surface:#fff; --ink:#2c3e50; --ink-2:#5d6d7e; --line:#e2e6ea;
   --green:#1faa55; --green-d:#128c43;
   --shadow:0 8px 24px rgba(44,62,80,.08);
   --radius:14px;
@@ -32,6 +32,9 @@ button,select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.7
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
 h1,h2,h3,h4{line-height:1.35;margin:0}
 .sec{padding:60px 0}
+/* فصل الأقسام عن بعضها مثل المواقع الاحترافية: تبادل لون الخلفية بين الأقسام
+   مع خط رفيع أعلى وأسفل الشريط الملوّن، ومسافة عمودية ثابتة لكل الأقسام */
+.sec-alt{background:var(--bg-soft);border-block:1px solid var(--line)}
 .sec-head{max-width:700px;margin:0 auto 34px;text-align:center}
 .sec-head h2{font-size:clamp(1.55rem,4vw,2.25rem);font-weight:800}
 .sec-head p{color:var(--ink-2);margin:6px 0 0}
