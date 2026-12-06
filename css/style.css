@@ -150,7 +150,8 @@ html[dir="rtl"] .drawer nav a.on{box-shadow:inset -3px 0 0 var(--beige)}
 .route .r-top{display:flex;align-items:center;gap:12px}
 .icon-box{width:46px;height:46px;flex:none;border-radius:50%;background:var(--beige-soft);display:grid;place-items:center;color:var(--beige-d)}
 .route h3{font-size:1.05rem;font-weight:800}
-.route p,.why p{margin:0;color:var(--ink-2);font-size:.92rem}
+.route p{margin:0;color:#fff;font-size:.92rem}
+.why p{margin:0;color:#c9d2da;font-size:.92rem}
 .route .r-actions{display:flex;gap:8px;margin-top:auto}
 .route .r-actions a{flex:1;text-align:center;text-decoration:none;font-weight:800;border-radius:8px;padding:9px 6px;font-size:.92rem}
 .r-book{background:var(--navy);color:#fff}.r-book:hover{background:var(--navy-2)}
