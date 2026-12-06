@@ -155,7 +155,9 @@ html[dir="rtl"] .drawer nav a.on{box-shadow:inset -3px 0 0 var(--beige)}
 .route .r-actions a{flex:1;text-align:center;text-decoration:none;font-weight:800;border-radius:8px;padding:9px 6px;font-size:.92rem}
 .r-book{background:var(--navy);color:#fff}.r-book:hover{background:var(--navy-2)}
 .r-wa{background:var(--green);color:#fff}.r-wa:hover{background:var(--green-d)}
-.why{padding:22px 18px;text-align:center}
+.why{padding:22px 18px;text-align:center;background:var(--navy);color:#fff;border-color:var(--navy)}
+.why h3{color:#fff}
+.why .icon-box{background:rgba(201,162,39,.18);color:#e8c96a}
 .why .icon-box{margin:0 auto 10px;width:52px;height:52px}
 .why h3{font-size:1rem;font-weight:800}
 .about{background:var(--surface);border-block:1px solid var(--line)}
