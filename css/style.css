@@ -39,6 +39,7 @@ h1,h2,h3,h4{line-height:1.35;margin:0}
 .btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-2)}
 .btn-beige{background:var(--beige);color:#fff}.btn-beige:hover{background:var(--beige-d)}
 .btn-wa{background:var(--green);color:#fff}.btn-wa:hover{background:var(--green-d)}
+.btn-gold{background:var(--gold);color:#1c2733}.btn-gold:hover{background:var(--gold-2);color:#fff}
 svg.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
 /* 3) الشريط العلوي والترويسة — تواصل مختصر بأيقونات صغيرة فقط */
@@ -251,14 +252,18 @@ footer.site .bottom{border-top:1px solid rgba(184,155,127,.3);padding:16px 0 84p
 
 /* 9) صفحة الفنادق — بطاقات الفنادق (نفس ألوان الموقع الأصلي) */
 .hotels-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
-.hotel-card{overflow:hidden;display:flex;flex-direction:column}
+.hotel-card{overflow:hidden;display:flex;flex-direction:column;background:var(--navy);border-color:var(--navy)}
 .hotel-photo{background:#e9edf0}
 .hotel-photo img{width:100%;height:210px;object-fit:cover;display:block}
 .hotel-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
-.hotel-body .city-tag{display:inline-block;align-self:flex-start;background:var(--beige-soft);color:var(--beige-d);font-weight:800;font-size:.82rem;border-radius:999px;padding:3px 12px}
-.hotel-body h3{font-size:1.08rem;font-weight:800}
-.hotel-body p{color:var(--ink-2);font-size:.92rem;margin:0}
-.hotel-body .btn{margin-top:auto}
+.hotel-body .city-tag{display:inline-block;align-self:flex-start;background:rgba(201,162,39,.16);color:var(--gold);font-weight:800;font-size:.82rem;border-radius:999px;padding:3px 12px;border:1px solid rgba(201,162,39,.45)}
+.hotel-body h3{font-size:1.08rem;font-weight:800;color:#fff}
+.hotel-body p{color:#fff;font-size:.92rem;margin:0}
+.hotel-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.88rem}
+.hotel-meta .stars{color:var(--gold);font-weight:800;letter-spacing:1px}
+.hotel-meta .dist{color:#d7dee6}
+.hotel-actions{display:flex;gap:10px;margin-top:auto}
+.hotel-actions .btn{flex:1;padding:11px 10px}
 .hotel-group{margin-bottom:38px}
 .hotel-group h2{font-size:clamp(1.3rem,3vw,1.7rem);font-weight:800;margin-bottom:18px}
 .hotel-group h2::after{content:"";display:block;width:56px;height:4px;background:linear-gradient(90deg,var(--gold),var(--beige));border-radius:2px;margin-top:10px}
