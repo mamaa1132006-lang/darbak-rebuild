@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=8" />
+<link rel="stylesheet" href="css/style.css?v=9" />
 </head>
 <body>
 
@@ -130,7 +130,12 @@
       </div>
 
       <form class="card book-card" id="bookForm" novalidate>
+        <div class="book-photo">
+          <img id="bookCarImg" src="assets/mercedes-s-class.jpg" alt="مرسيدس S-Class 2025 — سيارة فاخرة للحجز مع دربك" />
+          <span>سيارات VIP موديل 2025</span>
+        </div>
         <div class="route-chip" id="routeChip"></div>
+        <h3 class="form-sec">بياناتك</h3>
         <div class="form-grid">
           <div class="field">
             <label for="fName">الاسم الكامل</label>
@@ -140,6 +145,9 @@
             <label for="fPhone">رقم الجوال</label>
             <input id="fPhone" type="tel" placeholder="05xxxxxxxx" autocomplete="tel" dir="ltr" style="text-align:right" />
           </div>
+        </div>
+        <h3 class="form-sec">تفاصيل الرحلة</h3>
+        <div class="form-grid">
           <div class="field">
             <label for="fFrom">من مدينة</label>
             <select id="fFrom">
@@ -177,6 +185,17 @@
             <select id="fType">
               <option>رحلة فردية</option><option>رحلة جماعية</option><option>VIP</option>
             </select>
+          </div>
+        </div>
+        <div class="trip-summary" id="tripSummary">
+          <h3>ملخص رحلتك</h3>
+          <div class="ts-grid">
+            <div><span>من مدينة</span><b id="sumFrom">—</b></div>
+            <div><span>إلى مدينة</span><b id="sumTo">—</b></div>
+            <div><span>تاريخ الرحلة</span><b id="sumDate">—</b></div>
+            <div><span>وقت الرحلة</span><b id="sumTime">—</b></div>
+            <div><span>نوع السيارة</span><b id="sumCar">—</b></div>
+            <div><span>عدد المسافرين</span><b id="sumPax">—</b></div>
           </div>
         </div>
         <div class="form-err" id="formErr">فضلاً أكمل الحقول الأساسية: الاسم، رقم الجوال، مدينة الانطلاق والوصول، وتاريخ ووقت الرحلة.</div>
