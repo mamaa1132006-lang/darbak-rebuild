@@ -24,6 +24,8 @@
 html{scroll-behavior:smooth}
 section[id]{scroll-margin-top:78px}
 body{margin:0;font-family:"Almarai",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px}
+html,body{overflow-x:hidden} /* منع خروج الصفحة عن مسارها أفقيًا على الجوال */
+html,body{overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
 button,select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.75rem}

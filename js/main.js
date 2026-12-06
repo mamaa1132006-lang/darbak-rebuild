@@ -32,6 +32,20 @@ var ROUTES = [
   "مسار مخصص"
 ];
 
+var ROUTES_EN = [
+  "From Jeddah Airport to Makkah and back",
+  "From Jeddah to Makkah and back",
+  "From Taif Airport to Makkah and back",
+  "From Makkah to the train station and back",
+  "From Taif to Makkah and back",
+  "From Madinah Airport to Makkah and back",
+  "Custom route"
+];
+function routeLabel(ar){
+  var i = ROUTES.indexOf(ar);
+  return i > -1 ? ROUTES_EN[i] : ar;
+}
+
 var FLEET = [
   {name:"Toyota Camry 2025",          ar:"تويوتا كامري",   desc:"سيارة فاخرة للأفراد",     cat:"sedan", tag:"سيدان",       img:"assets/camry.jpg"},
   {name:"Land Cruiser 2025",          ar:"لاند كروزر",     desc:"سيارة دفع رباعي فاخرة",   cat:"suv",   tag:"دفع رباعي",   img:"assets/land-cruiser.jpg"},
@@ -281,6 +295,59 @@ var I18N = {
   "احجز النقل":"Book transfer",
   "إقامة فاخرة بجوار الحرم":"Luxury stay next to the Haram",
   "احجز هذا الفندق":"Book This Hotel",
+  /* عناوين المسارات (تظهر في بطاقات الرئيسية) */
+  "من مطار جدة إلى مكة والعكس":"From Jeddah Airport to Makkah and back",
+  "من جدة إلى مكة والعكس":"From Jeddah to Makkah and back",
+  "من مطار الطائف إلى مكة والعكس":"From Taif Airport to Makkah and back",
+  "من مكة إلى محطة القطار والعكس":"From Makkah to the train station and back",
+  "من الطائف إلى مكة والعكس":"From Taif to Makkah and back",
+  "من مطار المدينة إلى مكة والعكس":"From Madinah Airport to Makkah and back",
+  "مسار مخصص":"Custom route",
+  /* أوصاف الأسطول + «مع سائق محترف» + زر «احجز هذه السيارة» + الوسوم */
+  "سيارة فاخرة للأفراد · مع سائق محترف":"A luxury car for individuals · with a professional driver",
+  "سيارة دفع رباعي فاخرة · مع سائق محترف":"A luxury SUV · with a professional driver",
+  "الفخامة القصوى · مع سائق محترف":"Ultimate luxury · with a professional driver",
+  "سيارة فاخرة مريحة · مع سائق محترف":"A comfortable luxury car · with a professional driver",
+  "فان للعائلات والمجموعات · مع سائق محترف":"A van for families and groups · with a professional driver",
+  "سيارة عائلية فاخرة · مع سائق محترف":"A luxury family car · with a professional driver",
+  "مساحة واسعة وراحة · مع سائق محترف":"Spacious and comfortable · with a professional driver",
+  "سيارة أنيقة ومريحة · مع سائق محترف":"An elegant, comfortable car · with a professional driver",
+  "قمة الفخامة والراحة · مع سائق محترف":"The peak of luxury and comfort · with a professional driver",
+  "فان فاخر للإيجار · مع سائق محترف":"A luxury van for hire · with a professional driver",
+  "أناقة يابانية · مع سائق محترف":"Japanese elegance · with a professional driver",
+  "فان":"Van","عائلية":"Family","سيدان فاخرة":"Luxury sedan","فان فاخر":"Luxury van",
+  "احجز هذه السيارة ←":"Book this car →",
+  /* كلمة الفنادق في القائمة الجانبية والتذييل ومسار التنقل */
+  "الفنادق":"Hotels",
+  /* أسماء الفنادق الستة الجديدة + أوصاف الفنادق الاثني عشر */
+  "فندق سويس أوتيل مكة":"Swissôtel Makkah Hotel",
+  "فندق خمس نجوم في أبراج البيت بإطلالة على الحرم وخدمة راقية.":"A five-star hotel in Abraj Al Bait with Haram views and refined service.",
+  "فندق رافلز مكة بالاس":"Raffles Makkah Palace Hotel",
+  "أجنحة فاخرة بإطلالة على الحرم في أبراج البيت.":"Luxury suites with Haram views in Abraj Al Bait.",
+  "فندق حياة ريجنسي مكة جبل عمر":"Jabal Omar Hyatt Regency Makkah Hotel",
+  "فندق عصري في مشروع جبل عمر قريب من الحرم المكي.":"A modern hotel in the Jabal Omar project, close to the Grand Mosque.",
+  "فندق بولمان زمزم المدينة":"Pullman ZamZam Madinah Hotel",
+  "فندق خمس نجوم بواجهة زجاجية أنيقة قرب المسجد النبوي.":"A five-star hotel with an elegant glass façade near the Prophet's Mosque.",
+  "فندق دار الإيمان إنتركونتيننتال":"InterContinental Dar Al Iman Hotel",
+  "فندق خمس نجوم أمام المسجد النبوي مباشرة.":"A five-star hotel directly in front of the Prophet's Mosque.",
+  "فندق أنوار المدينة موفنبيك":"Anwar Al Madinah Mövenpick Hotel",
+  "فندق فاخر في الساحة الشمالية للمسجد النبوي.":"A luxury hotel in the northern courtyard of the Prophet's Mosque.",
+  "إقامة فاخرة في برج الساعة بجوار الحرم المكي مباشرة.":"A luxurious stay in the Clock Tower, right next to the Grand Mosque.",
+  "فندق خمس نجوم بإطلالة على الحرم، خطوات من بوابة الملك عبدالعزيز.":"A five-star hotel overlooking the Haram, steps from King Abdulaziz Gate.",
+  "غرفة بإطلالة مباشرة على الكعبة المشرفة في فندق فيرمونت مكة.":"A room with a direct view of the Holy Kaaba at Fairmont Makkah.",
+  "إقامة راقية بجوار المسجد النبوي الشريف.":"An elegant stay next to the Prophet's Mosque.",
+  "فندق فاخر على بعد خطوات من المسجد النبوي.":"A luxury hotel steps from the Prophet's Mosque.",
+  "فندق مميز بإطلالة على الحرم النبوي وخدمة راقية.":"A distinctive hotel with views of the Prophet's Mosque and refined service.",
+  /* مسافات الفنادق تحت أسمائها */
+  "بجوار الحرم مباشرة":"Right next to the Haram",
+  "خطوات من بوابة الملك عبدالعزيز":"Steps from King Abdulaziz Gate",
+  "إطلالة مباشرة على الكعبة":"Direct view of the Kaaba",
+  "إطلالة على الحرم":"Haram view",
+  "دقائق من الحرم":"Minutes from the Haram",
+  "بجوار المسجد النبوي":"Next to the Prophet's Mosque",
+  "خطوات من المسجد النبوي":"Steps from the Prophet's Mosque",
+  "إطلالة على الحرم النبوي":"View of the Prophet's Mosque",
+  "أمام المسجد النبوي":"In front of the Prophet's Mosque",
 };
 var I18N_REV = {};
 Object.keys(I18N).forEach(function(k){ I18N_REV[I18N[k]] = k; });
@@ -312,6 +379,9 @@ function applyLang(lang){
     document.getElementById("metaDesc").setAttribute("content",
       (lang === "en") ? PAGES_EN[name].desc : PAGES[name].desc);
   }
+  /* صفحة الحجز: ترجمة شريط المسار المختار وملخص الرحلة مع اللغة */
+  if (typeof window.setRouteChip === "function") window.setRouteChip();
+  if (typeof window.updateBookSummary === "function") window.updateBookSummary();
 }
 var _lt = document.getElementById("langToggle");
 if (_lt) _lt.addEventListener("click", function(){
@@ -333,11 +403,15 @@ carSel.innerHTML = '<option value="">اختر السيارة</option>' + CARS.ma
 var params = new URLSearchParams(location.search);
 var route = params.get("route") || "";
 var car = params.get("car") || "";
-if (route) {
+function setRouteChip(){
+  if (!route) return;
   var chip = document.getElementById("routeChip");
-  chip.textContent = "المسار المختار من الرئيسية: " + route;
+  chip.textContent = (currentLang === "en" ? "Selected route from the homepage: " : "المسار المختار من الرئيسية: ")
+    + (currentLang === "en" ? routeLabel(route) : route);
   chip.classList.add("show");
 }
+if (route) setRouteChip();
+window.setRouteChip = setRouteChip;
 if (car) carSel.value = car;
 
 /* صورة السيارة أعلى النموذج + ملخص الرحلة المباشر — صور الأسطول الموجودة فقط */
@@ -358,9 +432,10 @@ function updateSummary(){
   Object.keys(sumIds).forEach(function(sumId){
     var el = document.getElementById(sumId);
     var src = document.getElementById(sumIds[sumId]);
-    if (el && src) el.textContent = src.value ? src.value : "—";
+    if (el && src) el.textContent = src.value ? (currentLang === "en" ? (I18N[src.value] || src.value) : src.value) : "—";
   });
 }
+window.updateBookSummary = updateSummary;
 ["fFrom","fTo","fDate","fTime","fCar","fPax"].forEach(function(id){
   var el = document.getElementById(id);
   if (el) el.addEventListener("change", function(){ updateSummary(); updateBookPhoto(); });
